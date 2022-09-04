@@ -1,4 +1,7 @@
-Welcome to the PersonificationOfConversationalArtificialIntelligence wiki!
+Данный репозиторий содержит методы персонификации разговорного искусственного интеллекта.
+Схема порядка работа с методами представлена на схеме
+![Без заголовка](https://user-images.githubusercontent.com/106475151/188313409-3b1c02fc-cd1c-4c3e-9503-d5d352c96e85.png)
+
 
 ## Алгоритмы
 
