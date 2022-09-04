@@ -80,3 +80,12 @@ Welcome to the PersonificationOfConversationalArtificialIntelligence wiki!
 
 ### Retrieval модели
 
+В данном ислледовании были выбраны наиболее оптимальные конфигурации ранжирующих моделей, а именно Simple Bi-Encoder, CoBERT. 
+
+CoBERT
+
+![image](https://user-images.githubusercontent.com/37767459/188310872-cdbdcc13-f51b-470f-96c7-a7188a59adac.png)
+
+Simple Bi-Encoder
+
+![image](https://user-images.githubusercontent.com/37767459/188310900-2f70612f-6288-47c7-898c-3c24867b3f78.png)
